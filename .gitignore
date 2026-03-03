@@ -1,0 +1,32 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Dotnet tool artifacts
+**/.dotnet/**
+
+# App settings
+appsettings*.json
+
+# Logs
+*.log
+
+# Publish
+publish/
+
+# OS
+.DS_Store
+Thumbs.db
